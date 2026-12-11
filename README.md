@@ -1,4 +1,4 @@
-# EarningsWatch Season Desk
+#  SENTRY
 
 A terminal tool that finds the largest earnings surprises across a client list. A junior analyst uses it to pull Q1 to Q4 surprise numbers, see the top surprises represented as variable K, and save a report for a supervisor.
 
@@ -69,7 +69,7 @@ Peak extra memory (tracemalloc) is nearly the same for both methods, about 94 KB
 
 - Python 3 standard library only (`csv`, `datetime`, `os`)
 - Terminal interface, no GUI framework
-- Data: 411 defense-sector earnings results for nine tickers (BA, GD, HII, LDOS, LHX, LMT, NOC, RTX, TXT), 2015 to 2026
+- Data: 411 defense-sector  results for nine tickers (BA, GD, HII, LDOS, LHX, LMT, NOC, RTX, TXT), 2015 to 2026
 
 ## How to Run
 
@@ -81,7 +81,7 @@ Reports are saved to `reports/`.
 
 ## Data Source
 
-Earnings results come from a public GitHub dataset: https://github.com/dylan-jeon/earnings-surprise-analysis. The stored surprise column disagrees with the formula in 13 rows, so surprise is recalculated from the EPS fields.
+ results come from a public GitHub dataset: https://github.com/dylan-jeon/-surprise-analysis. The stored surprise column disagrees with the formula in 13 rows, so surprise is recalculated from the EPS fields.
 
 ## How AI Was Used
 
