@@ -1,6 +1,6 @@
 # EarningsWatch Season Desk
 
-A terminal tool that finds the largest earnings surprises across a client list. A junior analyst uses it to pull Q1 to Q4 surprise numbers, see the top K surprises, and save a report for a supervisor.
+A terminal tool that finds the largest earnings surprises across a client list. A junior analyst uses it to pull Q1 to Q4 surprise numbers, see the top surprises represented as variable K, and save a report for a supervisor.
 
 Built for AIT 512 (Data Structures), George Mason University, Fall 2026. Executed by Madeleine Gordillo.
 
@@ -48,7 +48,7 @@ Surprise percent for each result:
 Two Top-K methods are implemented and tested:
 
 - **Full sort then take K.** Quick sort (median-of-three pivot, insertion sort for pieces of 10 or fewer records), then the last K records, reversed.
-- **Quickselect then sort the top K.** Partitions until the pivot lands at index N - K, then sorts only the top K slice.
+- **Quickselect then sort the top K.** Partitions until the pivot lands at index N - K, then sorts only the top K slice. How many results our tool is sorting is represented by variable (N).
 
 Both return the same answer. The unit tests cover ties, K larger than the list, sorted and reversed input, equal values, K = 0, and an empty list.
 
