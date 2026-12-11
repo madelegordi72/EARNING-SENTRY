@@ -1,4 +1,4 @@
-#  SENTRY
+# EARNINGS SENTRY
 
 A terminal tool that finds the largest earnings surprises across a client list. A junior analyst uses it to pull Q1 to Q4 surprise numbers, see the top surprises represented as variable K, and save a report for a supervisor.
 
